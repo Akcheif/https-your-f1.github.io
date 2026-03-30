@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #111;
+    color: white;
+    text-align: center;
+}
+
+/* Login */
+.login-box {
+    margin-top: 100px;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 20px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkred;
+}
+
+/* Header */
+header {
+    background: red;
+    padding: 15px;
+}
+
+/* Hero */
+.hero {
+    padding: 50px;
+}
+
+/* Cards */
+#drivers {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #222;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+}
+.card button {
+    margin-top: 10px;
+    background: red;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: darkred;
+}
